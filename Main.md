@@ -5,3 +5,4 @@
 1. [План](https://github.com/WirexiaMini/ProjectFPSGame/wiki/Проект) <p>
 2. [Канбан и трудозатраты](https://github.com/WirexiaMini/ProjectFPSGame/wiki/Канбан-и-трудозатраты) <p>
 3. [IDEF0]() <p>
+4. [Руководство пользователя]() <p>
