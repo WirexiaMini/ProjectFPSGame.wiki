@@ -6,7 +6,9 @@
 
 Тех.писатель<p>
 ![](https://sun9-63.userapi.com/impg/Q2yiIAFCcd2rcSg74K5tYr-Wh_5uQkAUgJmSIA/n80aSVzAYxw.jpg?size=1083x751&quality=96&sign=1bddb8f967718e01d56724281478b1d7&type=album)
-Архитектор
+
+Архитектор<p>
+![](https://sun9-15.userapi.com/impg/Tulh2LmFHBW1kvpRGiSvOeOhcE2DjmOoWoXT6w/_RfTTDZcLs0.jpg?size=1083x752&quality=96&sign=35e0ffa9dbae40da5990a347735416ef&type=album)
 
 Аналитик<p>
 
