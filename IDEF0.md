@@ -10,5 +10,5 @@
 Аналитик
 
 Программист
-
+![](https://sun9-10.userapi.com/impg/i5Jye-4I1D6BR6S5I0yVIlusACMiDSpcXLJX1g/jyNYrqiGVp8.jpg?size=1082x748&quality=96&sign=533b6a4bd42f72b57ed8ebd657c08b50&type=album)
 Дизайнер
