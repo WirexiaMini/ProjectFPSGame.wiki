@@ -14,4 +14,6 @@
 
 Программист<p>
 ![](https://sun9-10.userapi.com/impg/i5Jye-4I1D6BR6S5I0yVIlusACMiDSpcXLJX1g/jyNYrqiGVp8.jpg?size=1082x748&quality=96&sign=533b6a4bd42f72b57ed8ebd657c08b50&type=album)
+
 Дизайнер<p>
+![](https://sun9-62.userapi.com/impg/hjmORBCFOyvYtFjqItUY8-YwK_drivVu0bFKLw/DdY24_9pwPo.jpg?size=1082x747&quality=96&sign=989e545143bf7fd39cee97aa71385a33&type=album)
