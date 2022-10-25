@@ -57,7 +57,7 @@
 ![](https://sun9-62.userapi.com/impg/hjmORBCFOyvYtFjqItUY8-YwK_drivVu0bFKLw/DdY24_9pwPo.jpg?size=1082x747&quality=96&sign=989e545143bf7fd39cee97aa71385a33&type=album) <p>
 1. Разбиение задач истории на подзадачи;
 2. Описание готового алгоритма функционала игры;
-3. Разработка логотип;
+3. Разработка логотипа;
 4. Разработка и отлаживание процедуры.
 
 ***
