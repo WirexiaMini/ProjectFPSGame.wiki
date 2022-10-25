@@ -1,21 +1,59 @@
 # IDEF0
-**Диаграммы ролей** <p>
+###  Диаграммы ролей <p>
 **Мастер**<p>
-![](https://sun9-10.userapi.com/impg/7NqxShixdUwEyJFniM2FS5GXXwP5PrFRVB7-cA/L9MIZ4llpMc.jpg?size=1085x751&quality=96&sign=fca0fc80377ccebdcb7e6c101bd0f169&type=album)
+![](https://sun9-10.userapi.com/impg/7NqxShixdUwEyJFniM2FS5GXXwP5PrFRVB7-cA/L9MIZ4llpMc.jpg?size=1085x751&quality=96&sign=fca0fc80377ccebdcb7e6c101bd0f169&type=album) <p>
+1. Назначение исполнителей; 
+2. Анализ требуемого время для каждой подзадачи;
+3. Добавление дополнительных задач на канбан-доску;
+4. Выявление проблемы;
+5. Отметка статуса задач на канбан-доске.
+***
 
 **Тестировщик**<p>
-![](https://sun9-18.userapi.com/impg/SsbHFJxkR7FCYJ457pdfR9apzdryQHDfeGuZKQ/xwbuus1mVdw.jpg?size=681x452&quality=96&sign=5245dc5f73ba3ee2a408808a254ac1a4&type=album)
+![](https://sun9-18.userapi.com/impg/SsbHFJxkR7FCYJ457pdfR9apzdryQHDfeGuZKQ/xwbuus1mVdw.jpg?size=681x452&quality=96&sign=5245dc5f73ba3ee2a408808a254ac1a4&type=album) <p>
+1. Определение стратегии тестирования входными данными;
+2. Нахождение несоответствия между перечнем проверяемых функций и данных, полученных в результате тестирования;
+3. Составление плана работы.
+***
 
 **Тех.писатель**<p>
-![](https://sun9-63.userapi.com/impg/Q2yiIAFCcd2rcSg74K5tYr-Wh_5uQkAUgJmSIA/n80aSVzAYxw.jpg?size=1083x751&quality=96&sign=1bddb8f967718e01d56724281478b1d7&type=album)
+![](https://sun9-63.userapi.com/impg/Q2yiIAFCcd2rcSg74K5tYr-Wh_5uQkAUgJmSIA/n80aSVzAYxw.jpg?size=1083x751&quality=96&sign=1bddb8f967718e01d56724281478b1d7&type=album) <p>
+1. Описание всех подзадач, требующих программной реализации;
+2. Описания для разработанных процедур;
+3. Разработка описания всех разработанных процедур и тестов;
+4. Анализ комментариев о среде внедрения. 
+***
+
 
 **Архитектор**<p>
-![](https://sun9-15.userapi.com/impg/Tulh2LmFHBW1kvpRGiSvOeOhcE2DjmOoWoXT6w/_RfTTDZcLs0.jpg?size=1083x752&quality=96&sign=35e0ffa9dbae40da5990a347735416ef&type=album)
+![](https://sun9-15.userapi.com/impg/Tulh2LmFHBW1kvpRGiSvOeOhcE2DjmOoWoXT6w/_RfTTDZcLs0.jpg?size=1083x752&quality=96&sign=35e0ffa9dbae40da5990a347735416ef&type=album) <p>
+1. Разбиение задачи на подзадачи;
+2. Определение дополнительных требований к задачам;
+3. Определение действий со всеми выявленными несоответствиями требованиям.
+***
+  
 
 **Аналитик**<p>
+1. Регистрирование истории как отдельной задачи проекта;
+2. Регистрирование возникающих дополнительных задач;
+3. Создание технического задания;
+4. Регистрирование всех выявленных несоответствий требованиям
+***
+
 
 **Программист**<p>
-![](https://sun9-10.userapi.com/impg/i5Jye-4I1D6BR6S5I0yVIlusACMiDSpcXLJX1g/jyNYrqiGVp8.jpg?size=1082x748&quality=96&sign=533b6a4bd42f72b57ed8ebd657c08b50&type=album)
+![](https://sun9-10.userapi.com/impg/i5Jye-4I1D6BR6S5I0yVIlusACMiDSpcXLJX1g/jyNYrqiGVp8.jpg?size=1082x748&quality=96&sign=533b6a4bd42f72b57ed8ebd657c08b50&type=album) <p>
+1. Разработка алгоритмов выполнения подзадач, требующих программной реализации;
+2. Разработка процедуры-обработчики;
+3. Разработка генераторов тестовых наборов данных;
+4. Разработка и отладка процедуры.
+***
+ 
 
 **Дизайнер**<p>
-![](https://sun9-62.userapi.com/impg/hjmORBCFOyvYtFjqItUY8-YwK_drivVu0bFKLw/DdY24_9pwPo.jpg?size=1082x747&quality=96&sign=989e545143bf7fd39cee97aa71385a33&type=album)
+![](https://sun9-62.userapi.com/impg/hjmORBCFOyvYtFjqItUY8-YwK_drivVu0bFKLw/DdY24_9pwPo.jpg?size=1082x747&quality=96&sign=989e545143bf7fd39cee97aa71385a33&type=album) <p>
+1. Разбиение задач истории на подзадачи;
+2. Разработка логотип;
+3. Разработка и отлаживание процедуры;
+
+***
