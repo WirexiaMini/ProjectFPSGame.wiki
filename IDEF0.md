@@ -36,6 +36,7 @@
   
 
 **Аналитик**<p>
+![](https://sun9-12.userapi.com/impg/3kEQYDsVXNBodQmUaZFS-jFfAalrZ5o-7yUNvQ/udWag2Apnhk.jpg?size=974x648&quality=96&sign=af4d1f8986e049fb1430485463c3c89e&type=album)
 1. Регистрирование истории как отдельной задачи проекта;
 2. Описание возникающих дополнительных задач;
 3. Создание технического задания;
