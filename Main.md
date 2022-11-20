@@ -7,3 +7,4 @@
 3. [IDEF0]() <p>
 4. [Руководство пользователя]() <p>
 5. [Список тестов](https://github.com/WirexiaMini/ProjectFPSGame/wiki/Список-тестов)<p>
+6. [Скриншоты](https://github.com/WirexiaMini/ProjectFPSGame/wiki/Скриншоты-геймплея) <p>
