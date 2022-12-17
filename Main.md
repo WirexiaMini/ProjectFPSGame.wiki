@@ -5,7 +5,7 @@
 1. [План](https://github.com/WirexiaMini/ProjectFPSGame/wiki/Проект) <p>
 2. [Канбан и трудозатраты](https://github.com/WirexiaMini/ProjectFPSGame/wiki/Канбан-и-трудозатраты) <p>
 3. [IDEF0](https://github.com/WirexiaMini/ProjectFPSGame/wiki/IDEF0) <p>
-4. [Руководство пользователя]() <p>
+4. [Руководство пользователя](https://github.com/WirexiaMini/ProjectFPSGame/wiki/Руководство-пользователя) <p>
 5. [Список тестов](https://github.com/WirexiaMini/ProjectFPSGame/wiki/Список-тестов)<p>
 6. [Скриншоты](https://github.com/WirexiaMini/ProjectFPSGame/wiki/Скриншоты-геймплея) <p>
 7. [Uml]() <p>
