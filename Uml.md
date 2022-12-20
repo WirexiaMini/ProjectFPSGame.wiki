@@ -96,31 +96,57 @@ _Код:_
 
 `class In as "Входящий"`
 
-class Out as "Выходящий"
-class man as "Управляющий"
-class inf as "Прототип игры"
-class vnesh as "Внешний"
-class vnutr as "Внутренний"
-class comp as "Соответствующий продукт"
-class tgm as "Обнаруженные несоответствия"
-class no as "Рекомендации по исправлению ошибок"
-class klient as "Требования владельца ПП"
-class rule as "ГОСТ Р 56920-2016"
-class Use as "Должностные инструкции"
-Потоки <|-- In
-Потоки <|-- Out
-Потоки <|-- man
-In <|-- inf
-man <|-- vnesh
-man <|-- vnutr
-Out<|-- comp
-Out<|-- tgm
-Out<|-- no
-vnesh <|-- rule
-vnesh <|-- klient
-vnutr <|-- Use
-hide members
-hide circle
-hide methods
-@enduml
+`class Out as "Выходящий"`
+
+`class man as "Управляющий"`
+
+`class inf as "Прототип игры"`
+
+`class vnesh as "Внешний"`
+
+`class vnutr as "Внутренний"`
+
+`class comp as "Соответствующий продукт"`
+
+`class tgm as "Обнаруженные несоответствия"`
+
+`class no as "Рекомендации по исправлению ошибок"`
+
+`class klient as "Требования владельца ПП"`
+
+`class rule as "ГОСТ Р 56920-2016"`
+
+`class Use as "Должностные инструкции"`
+
+`Потоки <|-- In`
+
+`Потоки <|-- Out`
+
+`Потоки <|-- man`
+
+`In <|-- inf`
+
+`man <|-- vnesh`
+
+`man <|-- vnutr`
+
+`Out<|-- comp`
+
+`Out<|-- tgm`
+
+`Out<|-- no`
+
+`vnesh <|-- rule`
+
+`vnesh <|-- klient`
+
+`vnutr <|-- Use`
+
+`hide members`
+
+`hide circle`
+
+`hide methods`
+
+`@enduml`
 
