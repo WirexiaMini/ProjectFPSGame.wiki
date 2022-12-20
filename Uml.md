@@ -82,3 +82,45 @@ _Код:_
 # Описание структуры объекта в формате ERD (Class)
 ![](http://www.plantuml.com/plantuml/png/RLB1RjD04BtlLwnoZrGgKGc90uGJ9qw8ix6NnegzMwrjE01IcWfK5DH8m9cqvGVSKbScWFiBit_4ownj9I87MpipxxtPjpFP9DP7WGrI6IP1bictOXI4aqDh2XqzCOcnyiKupfLuRArvunEZ10WnCZPITZFpNdY9fre6cHpG5_U16hfn2_U9QlerQClFYhohptSZqg1L-45tRaebNTDlOCwsKR5-vL5BO1etuw-cEudVJpTrymxuMgjitBQalrIvK_mx8QuNkUthxiJD85W1iuKAJNhaGHVKSAzhgW0zNfz0QcydrrTcKoUqShEEdH-cdloThg1RkYdgjxwBcrCb-MB7_ojJxHQTY3PUunoy5Q1_c7y3jOzeNQCrDN0FcVxP656xCmdTKu2kG5jrUfCaLheTnYLxHXciaZaBoG8b6bHu_yzeKafQqhAZso9HdlmLjYxeKjAvl7_mO7zlkBztxw23FSzQr3Tge7SByOQzjSPh713oYwoyau6WfHyfVDRouRlX45kr8ubTsf75_WWi8P-n9G8n1tuJDaCCNa23e_M0-m3pwi_Q22OoYLrlnluH1Mlv30oBSHmfcQhqfRAP3yBOXabVoCScoiGZfQCYJSG_)
 
+_Код:_
+
+`skinparam class {`
+
+`BackgroundColor White`
+
+`ArrowColor Black`
+
+`BorderColor Black`
+
+`}`
+
+`class In as "Входящий"`
+
+class Out as "Выходящий"
+class man as "Управляющий"
+class inf as "Прототип игры"
+class vnesh as "Внешний"
+class vnutr as "Внутренний"
+class comp as "Соответствующий продукт"
+class tgm as "Обнаруженные несоответствия"
+class no as "Рекомендации по исправлению ошибок"
+class klient as "Требования владельца ПП"
+class rule as "ГОСТ Р 56920-2016"
+class Use as "Должностные инструкции"
+Потоки <|-- In
+Потоки <|-- Out
+Потоки <|-- man
+In <|-- inf
+man <|-- vnesh
+man <|-- vnutr
+Out<|-- comp
+Out<|-- tgm
+Out<|-- no
+vnesh <|-- rule
+vnesh <|-- klient
+vnutr <|-- Use
+hide members
+hide circle
+hide methods
+@enduml
+
