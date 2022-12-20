@@ -154,3 +154,33 @@ _Код:_
 
 ![](http://www.plantuml.com/plantuml/png/TPBFIiD04CRlUOgXTr_0W_HLrdR1e4dAPbElJJrKGH1FtbBq2T9gx1z9V8MPD_BRmK0jzZ21tPtlztqpP9XxutoHt4JvTPnEZ3C99LcQZQvSbbZohh2H6VdC4Rzn8wNCUIipxdWj3xpbFPcSYjow258VZ-A9IJqDkE8LkcfUSITpMMWdVt33EqMiSR4R1EsjlJoIFaEs2GQeXdZ9bJR2One59pgx22ew9txLjaPcg7jk0OMWvdq8YOSMp-_S7HdBKnWedXflrHq5fF83ymM0xp2Xb0H2JLBsBl1eUfUJICqPFWSvbwmP8Qfb0QGUDdB7N_88GXsgpw4ZGbFXillTucVl-w-IDAzcr5ZjwS77zczEd0zNCRJf6B_23m00)
 
+_Код:_
+
+`@startuml`
+
+`skinparam monochrome true`
+
+`actor Тестировщик as user`
+
+`participant "Обработчик действий" as web`
+
+`participant "Базовое ПО" as serv`
+
+`user -> web : Совершение активного действия`
+
+`activate web`
+
+`web -> serv : Запрос на совершение действия`
+
+`activate serv`
+
+`serv -> web : Передача результата`
+
+`web -> user : Отображение результата проведенного действия`
+
+`deactivate serv`
+
+`deactivate web`
+
+`@enduml`
+
