@@ -1,5 +1,5 @@
 # Project: FPS game development
-#### Developers: [Утенкова Елена](https://github.com/Youel-jpg), [Рыкалов Андрей](https://github.com/WirexiaMini), [Науменкова Екатерина](https://github.com/LuchshayaKartoshka), [Цициашвили Софья](https://github.com/tzisd), [Воробьева Ирина](https://github.com/lilacfelicity)
+#### Developers: [Утенкова Елена](https://github.com/Youel-jpg), [Рыкалов Андрей](https://github.com/WirexiaMini), [Науменкова Екатерина](https://github.com/LuchshayaKartoshka), [Цициашвили Софья](https://github.com/tzisd), [Воробьева Ирина](https://github.com/lilacfelicity), [Бабенко Даниил](https://github.com/baben0101)
 
 ## Отчеты
 1. [План](https://github.com/WirexiaMini/ProjectFPSGame/wiki/Проект) <p>
